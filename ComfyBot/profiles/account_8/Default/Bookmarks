@@ -1,0 +1,37 @@
+{
+   "checksum": "1e54fbb25d92a354f7aeaf576726429e",
+   "roots": {
+      "bookmark_bar": {
+         "children": [  ],
+         "date_added": "13420747036695643",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13420747036695643",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13420747036695643",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CqYBCoUBCIiBAhJ/IACSAWwKagoOY2hyb21lX3N5bmNfYm0SBTUxIWJtGhIJj00E6IJPBgARj00E6IJPBgAiNAkjdOrngk8GABADGRtOmQd7CJRGIAEqHDUxIWJtL2ZkOjkxNjM3MjM1NTk0Njg4OTMxNjEpcGkH6IJPBgDqAQsI7ZD/zgYQwLqUWxIAKhg3MFlKTWVnWGJ4QUtsOHNJWVdmTW5BPT1IAxLDAQgDEr4BChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EmZaOkFEcXRBWnp3aEU2UXJmN2lod2ZkeUxGWkUyL2tOb0dQaU80V1l1YTEyMElkNHMzNGVkcVEvZVdjNlFFdkUzWG5ncUNxS1JPK0lPTDA0bUJyYmNLMFlyZ0tjYmpCR050UnpBPT0YACAAKAAwwM/B1pPwkwM4AEAAShx5ek5CMDFjbjU0QTdjUlUwdVQrL1BnbVR0VW89WgBlAAAAABKrAQgBEqYBChx5eEovNmZ2a2VjcjdrcDVFUXpCNHRXTHBkYkU9Ek5aOkFEcXRBWnc3YWtYTkFsVHRMYmNkNDNuS1kvalI5c1d5NmJpSXNSdlloT0kwTzZGRFJTa3BpUUVIMjZnNDV3UUg4TW55UVp4R05Hd3cYACAAKAAwwM/B1pPwkwM4AEAAShxhUkNXTGdoRjliNUlucUtJRHZ1Si9qdlFrRmM9WgBlAAAAABLDAQgCEr4BChxZY1NUb252RVNQd3FDczRMMmNyVmh2NjhMOTg9EmZaOkFEcXRBWnppM0x5VStTR3A5ZWkvRThNTjlPNkJEQ0hkeVJBUDNPdXhlOU5pamJMckRwRVhudkhsZGlVWTVqcEF3V2VjcmJkd05hcXlkeHZDSkhrUFd3RkQ5N0licWxPNUp3PT0YACAAKAAwwM/B1pPwkwM4AEAAShxvUFZraHdCUmJWNjVLQ1dSMitJT05IV29PdTg9WgBlAAAAADABOAA=",
+   "version": 1
+}

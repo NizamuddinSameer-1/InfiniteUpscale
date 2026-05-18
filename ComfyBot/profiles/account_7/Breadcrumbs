@@ -1,0 +1,52 @@
+0:02:14 Tab4 StartNav33 #renderer-script #link
+0:02:14 Tab4 FinishNav33
+0:02:14 Tab4 StartNav34 #renderer-script #auto_subframe
+0:02:14 Tab4 StartNav35 #renderer-script #auto_subframe
+0:02:15 Tab4 FinishNav34
+0:02:15 Tab4 PageLoad
+0:02:15 Tab4 FinishNav35
+0:02:15 Tab4 PageLoad
+0:02:15 Tab4 PageLoad
+0:02:15 Tab4 StartNav36 #renderer-script #auto_subframe
+0:02:15 Tab4 FinishNav36
+0:02:15 Tab4 PageLoad
+0:02:15 Memory Pressure: Moderate
+0:02:15 Tab4 StartNav37 #renderer-script #auto_subframe
+0:02:15 Tab4 FinishNav37
+0:02:15 Tab4 PageLoad
+0:02:15 TextSelectionChanged
+0:02:16 Tab4 StartNav38 #renderer-user #link
+0:02:19 Tab4 FinishNav38
+0:02:19 Tab4 StartNav39 #renderer-script #link
+0:02:19 Tab4 FinishNav39
+0:02:19 Tab4 PageLoad
+0:02:23 Tab4 StartNav40 #renderer-user #link
+0:02:24 Tab4 FinishNav40
+0:02:24 Tab4 PageLoad
+0:02:25 Memory Pressure: Moderate
+0:02:26 Widget Closed: StatusBubble
+0:02:26 Browser2 Close Tab4 at 0
+0:02:26 Widget Closed: BrowserWidget
+0:02:29 Tab3 StartNav41 #renderer-script #link
+0:02:29 Tab3 FinishNav41
+0:02:29 Tab3 StartNav42 #renderer-script #link
+0:02:29 Tab3 FinishNav42
+0:02:30 Tab3 StartNav43 #renderer-script #link
+0:02:30 Tab3 FinishNav43
+0:02:35 Memory Pressure: Moderate
+0:02:39 Tab3 StartNav44 #renderer-script #auto_subframe
+0:02:39 Tab3 FinishNav44
+0:02:39 Tab3 PageLoad
+0:02:45 Memory Pressure: Moderate
+0:02:55 Memory Pressure: Moderate
+0:03:05 Memory Pressure: Moderate
+0:03:10 Memory Pressure: None
+0:03:24 ProfileMenu_Opened
+0:03:24 ProfileMenu_Opened_Regular
+0:03:26 Widget Closed: ProfileMenuViewBase
+0:03:26 Tab3 StartNav45 #renderer-script #link
+0:03:26 Tab3 FinishNav45
+0:03:26 Browser1 Closed 3 tabs
+0:03:27 Widget Closed: BrowserWidget
+0:03:27 Media.Hidden
+0:03:27 Widget Closed: BrowserWidget

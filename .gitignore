@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.cover
+*.py,cover
+*.cpython-*
+.testrepository
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git
+.mypy_cache
+.pytest_cache
+.hypothesis
+
+# Profiles/browser data - exclude cache and profiles
+ComfyBot/profiles/**/Cache/**
+ComfyBot/profiles/**/Service Worker/**
+ComfyBot/profiles/**/IndexedDB/**
+ComfyBot/profiles/**/Local Storage/**
+ComfyBot/profiles/**/Session Storage/**
+ComfyBot/profiles/**/*LOG*
+ComfyBot/profiles/**/*CURRENT*
+ComfyBot/profiles/**/Extension Rules/**
+ComfyBot/profiles/**/Extension Scripts/**
+ComfyBot/profiles/**/Extension State/**
+ComfyBot/profiles/**/GCM Store/**
+ComfyBot/profiles/**/shared_proto_db/
+ComfyBot/profiles/**/Site Characteristics Database/
+ComfyBot/profiles/**/Sync Data/
+ComfyBot/profiles/**/optimization_guide_model_store/
+ComfyBot/profiles/**/OnDeviceHeadSuggestModel/
+ComfyBot/profiles/**/Subresource Filter/
+
+# Debug and temp folders
+ComfyBot/debug/
+ComfyBot/temp/
+ComfyBot/temp_pipeline/
+ComfyBot/workflows/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Requirements
+requirements.txt

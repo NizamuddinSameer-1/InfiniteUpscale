@@ -1,0 +1,154 @@
+{
+  "num_segments": 4,
+  "min_segments": 2,
+  "max_segments": 20,
+  "min_segment_duration_seconds": 30,
+  "headless": false,
+  "rotation_strategy": "least_used",
+  "credits_per_account": 400,
+  "adaptive_segments": true,
+  "stagger_launch_seconds": 3,
+
+  "accounts": [
+    {
+      "name": "account_1",
+      "email": "sameertheforeigner@gmail.com",
+      "profile_dir": "./profiles/account_1",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_2",
+      "email": "moviesverse0876@gmail.com",
+      "profile_dir": "./profiles/account_2",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_3",
+      "email": "moviesverse0123@gmail.com",
+      "profile_dir": "./profiles/account_3",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_4",
+      "email": "growthovercomfort01@gmail.com",
+      "profile_dir": "./profiles/account_4",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_5",
+      "email": "liamfoster92663@gmail.com",
+      "profile_dir": "./profiles/account_5",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_6",
+      "email": "s61260362@gmail.com",
+      "profile_dir": "./profiles/account_6",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_7",
+      "email": "emmarivers93638@gmail.com",
+      "profile_dir": "./profiles/account_7",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_8",
+      "email": "noahwalkervlogs7467@gmail.com",
+      "profile_dir": "./profiles/account_8",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_9",
+      "email": "Diyaryenabgrub2634@gmail.com",
+      "profile_dir": "./profiles/account_9",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_10",
+      "email": "oliverjbennett987@gmail.com",
+      "profile_dir": "./profiles/account_10",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_11",
+      "email": "sofiarossart987@gmail.com",
+      "profile_dir": "./profiles/account_11",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_12",
+      "email": "lucaspmiller987@gmail.com",
+      "profile_dir": "./profiles/account_12",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_13",
+      "email": "ishaann823@gmail.com",
+      "profile_dir": "./profiles/account_13",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_14",
+      "email": "REPLACE_account14@gmail.com",
+      "profile_dir": "./profiles/account_14",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_15",
+      "email": "REPLACE_account15@gmail.com",
+      "profile_dir": "./profiles/account_15",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_16",
+      "email": "REPLACE_account16@gmail.com",
+      "profile_dir": "./profiles/account_16",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_17",
+      "email": "REPLACE_account17@gmail.com",
+      "profile_dir": "./profiles/account_17",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_18",
+      "email": "REPLACE_account18@gmail.com",
+      "profile_dir": "./profiles/account_18",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_19",
+      "email": "REPLACE_account19@gmail.com",
+      "profile_dir": "./profiles/account_19",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    },
+    {
+      "name": "account_20",
+      "email": "REPLACE_account20@gmail.com",
+      "profile_dir": "./profiles/account_20",
+      "cloud_url": "https://www.comfy.org/cloud",
+      "launch_url": "https://cloud.comfy.org"
+    }
+  ]
+}
