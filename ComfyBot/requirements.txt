@@ -1,0 +1,4 @@
+python-telegram-bot
+playwright
+gdown
+ffmpeg-python

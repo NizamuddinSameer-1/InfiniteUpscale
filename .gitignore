@@ -55,5 +55,9 @@ ComfyBot/workflows/
 .DS_Store
 Thumbs.db
 
+# Environment files
+.env
+.env.*
+
 # Requirements
-requirements.txt
+# requirements.txt should be tracked for dependency management
